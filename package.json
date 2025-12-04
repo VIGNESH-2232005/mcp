@@ -1,0 +1,24 @@
+{
+  "name": "example-mcp-server",
+  "version": "1.0.0",
+  "description": "A simple Model Context Protocol (MCP) server for Claude Desktop",
+  "main": "dist/mcp/server.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/mcp/server.js",
+    "dev": "ts-node src/mcp/server.ts"
+  },
+  "keywords": [
+    "mcp",
+    "claude",
+    "model-context-protocol"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "ts-node": "^10.9.2"
+  },
+  "dependencies": {}
+}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "example-mcp-server": {
+      "command": "node",
+      "args": ["dist/mcp/server.js"],
+      "env": {}
+    }
+  }
+}
